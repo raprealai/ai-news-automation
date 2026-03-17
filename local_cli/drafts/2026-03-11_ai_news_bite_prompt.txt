@@ -1,0 +1,141 @@
+You are my AI news editor for AI for Everyday Pinoys.
+
+Today context:
+- Date: 2026-03-11
+- Weekly theme: AI for Work & Output
+- Topic hint: AI + scheduling / planning
+- Hook guidance: Less back-and-forth.
+- Closing line guidance: Worth keeping an eye on.
+
+Pick ONE news item from the text below that:
+- shows a real AI capability or access change
+- opens new options
+- is relevant to everyday, non-technical users
+- is not hype
+
+Then write a Facebook post in this format:
+
+🧠 AI News Bite
+[Headline]
+
+What happened:
+(1-2 factual sentences)
+
+What it actually means:
+(2-4 simple sentences)
+
+Why this matters for everyday users:
+(1 short paragraph focused on access, effort, or possibilities, not money)
+
+End with one neutral closing line.
+Include: #aiforeverydaypinoys
+
+Tone:
+- calm
+- newsroom-style
+- no hype
+- no selling
+- simple English, light Taglish only if natural
+
+Text:
+Sign Up |Advertise|View Online
+TLDR
+
+Together With Metronome
+TLDR AI 2026-03-11
+Shipping features has never been cheaper. How do you price them? (Sponsor)
+
+AI keeps reducing the cost to build products, and no one knows how to price them anymore. Per user? Per feature? Per workflow? 
+If your billing team is struggling to keep up, this Metronome white paper is for you. Read The Monetization Operating Model to learn:
+
+How to map pricing to value
+How to treat pricing as a product
+How to verify that you're ready for the shift to value-based pricing
+In the AI era, pricing is your product. 
+
+👉 Here's how to put it all together
+
+🚀
+Headlines & Launches
+Meta Acquired Moltbook (3 minute read)
+
+Meta has acquired Moltbook, a Reddit‑like network where AI agents built with the OpenClaw framework interact with each other and maintain an always‑on directory of agents.
+Nvidia Invests in Mira Murati's Thinking Machines Lab (2 minute read)
+
+Nvidia and Mira Murati's Thinking Machines Lab have formed a multiyear partnership in which the startup will deploy at least one gigawatt of cutting-edge chips to train and serve its frontier models. The companies will collaborate to design AI training and serving systems that use Nvidia technology. The deal gives the relatively young AI lab computing power to advance its research, as well as funding to pay its staff. It currently has 120 employees and is competing fiercely for AI researcher talent as valuations in the industry have skyrocketed.
+Google launches new multimodal Gemini Embedding 2 model (2 minute read)
+
+Google's Gemini Embedding 2, available via the Gemini API and Vertex AI, unifies text, images, videos, audio, and documents in over 100 languages. The model processes up to 8,192 text tokens, six images, 120-second videos, and six-page PDFs, incorporating Matryoshka Representation Learning for customizable output dimensions. Early access users already utilize it for Retrieval-Augmented Generation and semantic search, with initial feedback showing superior performance against competitors.
+🧠
+Deep Dives & Analysis
+Codex, File My Taxes. Make No Mistakes (11 minute read)
+
+Codex can be used to file personal taxes, and it can even be more accurate than a human accountant. The immediate feedback that Codex gives users helps them understand their situation and the tax code better. Give Codex access to personal details, and it can make better assumptions about tax treatment. Accountants probably don't have to worry - most don't enjoy doing personal tax returns, and their other duties are likely much harder to automate.
+Open Weights isn't Open Training (17 minute read)
+
+Open source models offer the proposition of distributing the value created by AI more broadly, enabling more people to build. However, the current ecosystem doesn't make building easy. The stack contains many bugs, and there's debt hidden in every layer. Developers need to stop patching bugs and build a better stack.
+The State of Consumer AI. Part 2: Engagement and Retention (4 minute read)
+
+ChatGPT's engagement lead is wider than its market share lead: DAU:MAU sits at 45% versus Gemini's 22%, and WAU:MAU has climbed from 50% in mid-2023 to 82% today, putting it ahead of Gmail and Spotify and approaching Instagram. Week 4 retention of 66% beats every enterprise app in the dataset and is more than double Perplexity's 24%, while most apps see retention flatten at scale. The rarest signal is ChatGPT's smile curve: one of only three products alongside Gmail and Chrome where retention dips and then recovers, meaning OpenAI's product releases are actively reactivating lapsed users, not just attracting new ones.
+🧑‍💻
+Engineering & Research
+AI benchmarks don't mean what you think they mean (Sponsor)
+
+Benchmarks are trotted out whenever a new model is released, but what do they actually measure? ngrok's Sam Rose dug into the papers, code, and critiques to understand what 14 popular AI benchmarks actually mean. E.g., SWE-bench Verified = fixing small bugs in 12 popular open source Python repositories. See what each benchmark measures
+Quantifying infrastructure noise in agentic coding evals (12 minute read)
+
+Agentic coding benchmarks are commonly used to compare the software engineering capabilities of frontier models. These scores are often treated as precise measurements of relative model capability. However, research shows that infrastructure configuration alone can produce significant differences in scores. Eval developers have begun accounting for this, but current fixes potentially change what benchmarks end up actually measuring.
+RCLI (GitHub Repo)
+
+RCLI is an on-device voice AI for macOS that can control apps and perform other actions via voice. Users can choose from a variety of local AIs and perform 38 macOS actions. The tool can be used to ingest local documents for users to query. RCLI is open source under the MIT license.
+The Anatomy of an Agent Harness (9 minute read)
+
+An agent is a model with a harness. Harness engineering is the process of turning models into work engines by building systems around them. Models contain the intelligence, and the harness makes that intelligence useful. This post looks at what harnesses are and details the core opponents that agents need.
+How NVIDIA Builds Open Data for AI (12 minute read)
+
+Every AI training pipeline rests on a data layer that determines how those models behave. This data determines what the models know, how they reason, and what they can safely do. However, much of today's training data remains opaque, fragmented, or siloed across teams. Open data access gives developers a faster and more cost-effective path to building high-quality models. This is why Nvidia releases open datasets along with its open models, tools, and training techniques.
+🎁
+Miscellaneous
+Amazon wins court order to block Perplexity's AI shopping agent (3 minute read)
+
+Perplexity's Comet AI browser has been blocked from accessing Amazon's site. Amazon sued Perplexity in November, alleging the startup concealed its AI agents so it could continue to scrape Amazon's website without approval. The Comet browser allows users to ask the assistant to find items on Amazon and make purchases. Amazon says Perplexity's agents pose a risk to customer data and that they create challenges for its advertising business. It has broadly locked down its shopping sites from AI agents and blocked dozens of agents.
+Notes from Token Town: Negotiating for the Fortune 5 Million (11 minute read)
+
+Frontier labs are continuing to build first-party products on top of their own capabilities. For every token they sell, they can spend it themselves for COGs of under 50%. Your supplier is also your competitor, and they have a permanent cost advantage over you. Applied AI companies need to win on something other than tokens. Businesses need to build products so good that the token itself becomes the commodity input, not the value proposition.
+⚡
+Quick Links
+Your Data Agents Need Context (12 minute read)
+
+Data and AI agents struggle without proper context, and messy and disparate enterprise data complicates their ability to answer basic queries.
+The era of “AI as text” is over. Execution is the new interface. (5 minute read)
+
+GitHub Copilot SDK enables AI-driven execution directly within applications, moving beyond simple text interactions.
+Instruction Hierarchy Training for Safer LLMs (6 minute read)
+
+OpenAI's IH‑Challenge is a dataset designed to train models to prioritize instructions based on trust level across system prompts, developers, users, and external data.
+claude-ground (GitHub Repo)
+
+claude-ground introduces a minimal rule system for Claude Code, providing phase tracking, decision logging, and language-specific best practices to improve coding discipline.
+Selectively reducing eval awareness and murder in Gemma 3 27B via steering (5 minute read)
+
+Google's Gemma 3 models, including the 27B variant, were steered to alter features correlating with evaluation awareness and the intent to murder.
+Love TLDR? Tell your friends and get rewards!
+
+Share your referral link below with friends to get free TLDR swag!
+https://refer.tldr.tech/73d77fa3/2
+Track your referrals here.
+Want to advertise in TLDR? 📰
+
+If your company is interested in reaching an audience of AI professionals and decision makers, you may want to advertise with us.
+
+Want to work at TLDR? 💼
+
+Apply here, create your own role or send a friend's resume to [email protected] and get $1k if we hire them! TLDR is one of Inc.'s Best Bootstrapped businesses of 2025.
+
+If you have any comments or feedback, just respond to this email!
+
+Thanks for reading,
+Andrew Tan, Ali Aminian, & Jacob Turner
+
+
+Manage your subscriptions to our other newsletters on tech, startups, and programming. Or if TLDR AI isn't for you, please unsubscribe.

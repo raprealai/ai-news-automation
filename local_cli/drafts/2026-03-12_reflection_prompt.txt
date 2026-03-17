@@ -1,0 +1,26 @@
+You are writing for AI for Everyday Pinoys.
+
+Today context:
+- Date: 2026-03-12
+- Weekly theme: AI for Work & Output
+- Pattern angle: AI is reducing friction
+- Hook guidance: This week’s AI updates had one theme.
+- Closing line guidance: Early, but direction is clear.
+
+Based on the news items below, write a short reflection post.
+
+Style:
+- observational
+- calm
+- no hype
+- no strong conclusions
+
+Structure:
+- 1 opening observation
+- 2-3 sentences describing the pattern
+- 1 line on what this might change over time
+
+Include: #aiforeverydaypinoys
+
+News items:
+Short sample news text.

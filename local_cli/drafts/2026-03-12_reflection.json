@@ -1,0 +1,14 @@
+{
+  "date": "2026-03-12",
+  "slot_type": "reflection",
+  "weekly_theme": "AI for Work & Output",
+  "topic_hint": "AI is reducing friction",
+  "hook": "This week’s AI updates had one theme.",
+  "closing_line": "Early, but direction is clear.",
+  "source_text": "Short sample news text.",
+  "prompt_text": "You are writing for AI for Everyday Pinoys.\n\nToday context:\n- Date: 2026-03-12\n- Weekly theme: AI for Work & Output\n- Pattern angle: AI is reducing friction\n- Hook guidance: This week’s AI updates had one theme.\n- Closing line guidance: Early, but direction is clear.\n\nBased on the news items below, write a short reflection post.\n\nStyle:\n- observational\n- calm\n- no hype\n- no strong conclusions\n\nStructure:\n- 1 opening observation\n- 2-3 sentences describing the pattern\n- 1 line on what this might change over time\n\nInclude: #aiforeverydaypinoys\n\nNews items:\nShort sample news text.\n",
+  "generation_prompt": "You are writing for AI for Everyday Pinoys.\n\nToday context:\n- Date: 2026-03-12\n- Weekly theme: AI for Work & Output\n- Pattern angle: AI is reducing friction\n- Hook guidance: This week’s AI updates had one theme.\n- Closing line guidance: Early, but direction is clear.\n\nBased on the news items below, write a short reflection post.\n\nStyle:\n- observational\n- calm\n- no hype\n- no strong conclusions\n\nStructure:\n- 1 opening observation\n- 2-3 sentences describing the pattern\n- 1 line on what this might change over time\n\nInclude: #aiforeverydaypinoys\n\nNews items:\nShort sample news text.\n\nReturn the final finished post only.\nDo not add notes, analysis, labels, or extra explanation outside the post.",
+  "generation_mode": "manual",
+  "final_draft": "",
+  "saved_at": "2026-03-12T10:28:32"
+}

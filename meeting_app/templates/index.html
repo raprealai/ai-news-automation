@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Listener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__left">Meeting Console</div>
+      <div class="topbar__center">
+        <img src="{{ url_for('static', filename='sjs-logo.png') }}" alt="SJS 2001 logo" class="topbar__logo">
+        <span class="topbar__brand">SJS DOS MIL UNO</span>
+      </div>
+      <div class="topbar__right">Browser Only</div>
+    </header>
+
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Live Meeting Intelligence</p>
+          <h1>MEETING TRANSCRIBER</h1>
+          <p class="subhead">Transcript While You Talk. Summary When You Stop.</p>
+
+          <div class="hero__meta">
+            <div class="meta-card">
+              <span class="meta-label">Mode</span>
+              <strong>Browser Speech</strong>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Output</span>
+              <strong>Transcript + Summary</strong>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Storage</span>
+              <strong>Download on Demand</strong>
+            </div>
+          </div>
+
+          <section class="controls">
+            <button id="startBtn" class="button button--primary">Start Meeting</button>
+            <button id="stopBtn" class="button button--ghost" disabled>Stop + Summarize</button>
+            <button id="downloadBtn" class="button button--ghost" disabled>Download Notes</button>
+            <span id="statusPill" class="status idle">Idle</span>
+          </section>
+        </div>
+        <div class="hero__crest-wrap">
+          <img src="{{ url_for('static', filename='sjs-logo.png') }}" alt="SJS 2001 crest" class="hero__crest">
+        </div>
+      </section>
+
+      <section class="workspace">
+        <article class="panel panel--transcript">
+          <div class="panel__header">
+            <div>
+              <p class="panel__eyebrow">Live Feed</p>
+              <h2>Transcript</h2>
+            </div>
+            <span class="panel__tag">Real Time</span>
+          </div>
+          <textarea id="transcriptBox" placeholder="Live transcript will appear here..." readonly></textarea>
+        </article>
+
+        <article class="panel panel--summary">
+          <div class="panel__header">
+            <div>
+              <p class="panel__eyebrow">Post-Meeting</p>
+              <h2>Summary</h2>
+            </div>
+            <span class="panel__tag">Structured</span>
+          </div>
+          <textarea id="summaryBox" placeholder="Meeting summary will appear after you stop recording." readonly></textarea>
+        </article>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
